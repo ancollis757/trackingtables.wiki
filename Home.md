@@ -20,9 +20,9 @@ Welcome to the trackingtables wiki!
 
 2. Copy all other data into NeckInj_Uploader.
 
-3. Drag down the formula in K2 down until the end of the data and note the final row number.
+3. Drag down the formula in J2 down until the end of the data and note the final row number.
 
-4. Select column K and copy.
+4. Select column J and copy.
 
 5. Paste into SQL Server query window (on correct database) and remove the starting and ending speech marks.
 
