@@ -32,3 +32,7 @@ Welcome to the trackingtables wiki!
 
 8. Ensure to delete all data from NeckInj_Uploader and Scratch_Formatter before committing and changes to the NeckInj_Uploader template.
 
+# Data Creation
+
+Carriage returns should be avoided in the "Notes" column. Either bespoke code or manual deletion is required to enter into SQL.
+
