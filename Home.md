@@ -2,6 +2,10 @@ Welcome to the trackingtables wiki!
 
 # Instructions
 
+IF IMPORTING LEGACY DATA, FOLLOW ALL STEPS.
+
+IF IMPORTING NEWLY RECORDED DATA ONLY, TYPE DATA DIRECTLY INTO tab NeckInj_Uploader then skip to step 3.
+
 1. Copy data from source into Scratch_Formatter.
 
 1a. Make changes to the column headings as necessary to exactly match that in NeckInj_Uploader.
