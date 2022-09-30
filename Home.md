@@ -4,7 +4,7 @@ Welcome to the trackingtables wiki!
 
 IF IMPORTING LEGACY DATA, FOLLOW ALL STEPS.
 
-IF IMPORTING NEWLY RECORDED DATA ONLY, TYPE DATA DIRECTLY INTO tab NeckInj_Uploader then skip to step 3.
+IF IMPORTING NEWLY RECORDED DATA ONLY, TYPE DATA DIRECTLY INTO tab Scratch_Formatter then skip to 1d.1.
 
 1. Copy data from source into Scratch_Formatter.
 
@@ -24,21 +24,21 @@ IF IMPORTING NEWLY RECORDED DATA ONLY, TYPE DATA DIRECTLY INTO tab NeckInj_Uploa
 
 1d.3 Copy from Notepad++ into the date column of NeckInj_Uploader. The Date column must be of "TEXT" format. Otherwise the date will be changed to a number that SQL won't recognise as a date.
 
+1d.4 Look up the current PeriodName from the table; do a SELECT * on [Tracking].[dbo].[NeckInj_wPeriod] and see period for latest entry. Or, create a new period if relevant. Paste into top row and pull down for all rows.
+
 2. Copy all other data into NeckInj_Uploader.
 
-3. Drag down the formula in J2 and K2 down until the end of the data.
+3. Drag down the formula in K2, L2 and M2 down until the end of the data (or delete rows below the data if necessary for those columns to be empty below the data.
 
-4. Log up the current PeriodName from the table; do a SELECT * on [Tracking].[dbo].[NeckInj_wPeriod] and see period for latest entry. Or, create a new period if relevant.
+4. Select column M and copy.
 
-5. Select column K and copy.
+5. Paste into SQL Server query window (on correct database) and remove the starting and ending speech marks.
 
-6. Paste into SQL Server query window (on correct database) and remove the starting and ending speech marks.
+6. Delete the starting speech mark, the speech mark after "VALUES" and the final comma.
 
-7. Delete the starting speech mark, the speech mark after "VALUES" and the final comma.
+7. Hit F5 to run the query.
 
-8. Hit F5 to run the query.
-
-9. Ensure to delete all data from NeckInj_Uploader and Scratch_Formatter before committing and changes to the NeckInj_Uploader template.
+8. Ensure to delete all data from NeckInj_Uploader and Scratch_Formatter before committing and changes to the NeckInj_Uploader template.
 
 # Data Creation Guidance
 
