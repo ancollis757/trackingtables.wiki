@@ -24,17 +24,19 @@ Welcome to the trackingtables wiki!
 
 3. Drag down the formula in J2 and K2 down until the end of the data.
 
-4. Select column K and copy.
+4. Log up the current PeriodName from the table; do a SELECT * on [Tracking].[dbo].[NeckInj_wPeriod] and see period for latest entry. Or, create a new period if relevant.
 
-5. Paste into SQL Server query window (on correct database) and remove the starting and ending speech marks.
+5. Select column K and copy.
 
-6. Delete the starting speech mark, the speech mark after "VALUES" and the final comma.
+6. Paste into SQL Server query window (on correct database) and remove the starting and ending speech marks.
 
-7. Hit F5 to run the query.
+7. Delete the starting speech mark, the speech mark after "VALUES" and the final comma.
 
-8. Ensure to delete all data from NeckInj_Uploader and Scratch_Formatter before committing and changes to the NeckInj_Uploader template.
+8. Hit F5 to run the query.
 
-# Data Creation
+9. Ensure to delete all data from NeckInj_Uploader and Scratch_Formatter before committing and changes to the NeckInj_Uploader template.
+
+# Data Creation Guidance
 
 Carriage returns should be avoided in the "Notes" column. Either bespoke code or manual deletion is required to enter into SQL.
 
