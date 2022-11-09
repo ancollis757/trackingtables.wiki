@@ -2,6 +2,8 @@ Welcome to the trackingtables wiki!
 
 # Instructions
 
+0. Create a new branch for the latest update, e.g. "December 2022 update." Remaining instructions as below followed on this branch.
+
 1. Copy data from source, be that archived table or newly recorded data into Scratch_Formatter.
 
 1a. Make changes to the column headings as necessary to exactly match that in NeckInj_Uploader.
@@ -38,7 +40,9 @@ Welcome to the trackingtables wiki!
 
 9. Run SINGLEUSE_FillGapsinTimeSeries.sql to fill in any gaps in the time series. Edit the day count therein as needed.
 
-10. Push all changes in case fixes made to NeckInjUploader and to capture last gap filling date range. 
+10. Push all changes in case fixes made to NeckInjUploader and to capture last gap filling date range.
+
+11. Merge back into master, fixing conflicts as needed.
 
 # Data Creation Guidance
 
