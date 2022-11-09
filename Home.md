@@ -2,11 +2,7 @@ Welcome to the trackingtables wiki!
 
 # Instructions
 
-IF IMPORTING LEGACY DATA, FOLLOW ALL STEPS.
-
-IF IMPORTING NEWLY RECORDED DATA ONLY, TYPE DATA DIRECTLY INTO tab Scratch_Formatter then skip to 1d.1.
-
-1. Copy data from source into Scratch_Formatter.
+1. Copy data from source, be that archived table or newly recorded data into Scratch_Formatter.
 
 1a. Make changes to the column headings as necessary to exactly match that in NeckInj_Uploader.
 
@@ -43,4 +39,6 @@ IF IMPORTING NEWLY RECORDED DATA ONLY, TYPE DATA DIRECTLY INTO tab Scratch_Forma
 # Data Creation Guidance
 
 Carriage returns should be avoided in the "Notes" column. Either bespoke code or manual deletion is required to enter into SQL.
+
+9. Run SINGLEUSE_FillGapsinTimeSeries.sql to fill in any gaps in the time series. Edit the day count therein as needed.
 
