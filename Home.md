@@ -34,11 +34,15 @@ Welcome to the trackingtables wiki!
 
 7. Hit F5 to run the query.
 
-8. Ensure to delete all data from NeckInj_Uploader and Scratch_Formatter before committing and changes to the NeckInj_Uploader template.
+8. Ensure to delete all data from NeckInj_Uploader and Scratch_Formatter before pushing any changes to the NeckInj_Uploader template.
+
+9. Run SINGLEUSE_FillGapsinTimeSeries.sql to fill in any gaps in the time series. Edit the day count therein as needed.
+
+10. Push all changes in case fixes made to NeckInjUploader and to capture last gap filling date range. 
 
 # Data Creation Guidance
 
 Carriage returns should be avoided in the "Notes" column. Either bespoke code or manual deletion is required to enter into SQL.
 
-9. Run SINGLEUSE_FillGapsinTimeSeries.sql to fill in any gaps in the time series. Edit the day count therein as needed.
+
 
