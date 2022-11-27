@@ -26,9 +26,9 @@ Welcome to the trackingtables wiki!
 
 2. Copy all other data into relevant Uploader.
 
-3. Drag down the formula in K2, L2 and M2 down until the end of the data (or delete rows below the data if necessary for those columns to be empty below the data.
+3. Drag down the formulae in any light blue cells until the end of the data (or delete rows below the data if necessary for those columns to be empty below the data.
 
-4. Select column M and copy.
+4. Select last column and copy.
 
 5. Paste into SQL Server query window (on correct database) and remove the starting and ending speech marks.
 
