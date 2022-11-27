@@ -36,9 +36,9 @@ Welcome to the trackingtables wiki!
 
 7. Hit F5 to run the query.
 
-8. Ensure to delete all data from NeckInj_Uploader and Scratch_Formatter before pushing any changes to the NeckInj_Uploader template.
+8. Delete all data from NeckInj_Uploader and Scratch_Formatter. This is to avoid pushing data to GH.
 
-9. Run SINGLEUSE_FillGapsinTimeSeries.sql, editing to point to the correct table, to fill in any gaps in the time series. Edit the day count therein as needed.
+9. Run relevant FillGapsinTimeSeries.sql for table to fill in any gaps in the time series. Edit the day count therein as needed. BROKEN: WAS WORKING; NOT ISN'T. BUILD A NEW SOLUTION THAT DOES THIS IN PYTHON AND RE-UPLOADS TABLE.
 
 10. Push all changes in case fixes made to relevant Uploader and to capture last gap filling date range.
 
