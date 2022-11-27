@@ -1,12 +1,12 @@
 Welcome to the trackingtables wiki!
 
-# Instructions
+# Instructions (table agnostic)
 
-0. Create a new branch for the latest update, e.g. "December 2022 update." Remaining instructions as below followed on this branch.
+0. Create a new branch for the latest update, specifying which table is being updated e.g. "December 2022 update - TimeTrack." Remaining instructions as below followed on this branch.
 
 1. Copy data from source, be that archived table or newly recorded data into Scratch_Formatter.
 
-1a. Make changes to the column headings as necessary to exactly match that in NeckInj_Uploader.
+1a. Make changes to the column headings as necessary to exactly match that into the relevant Uploader.
 
 1b.1 Replace all "Null" or "NOT TRACKED" or similar to empty.
 
@@ -20,11 +20,11 @@ Welcome to the trackingtables wiki!
 
 1d.2 Copy then paste the dates into Notepad ++ or similar.
 
-1d.3 Copy from Notepad++ into the date column of NeckInj_Uploader. The Date column must be of "TEXT" format. Otherwise the date will be changed to a number that SQL won't recognise as a date.
+1d.3 Copy from Notepad++ into the date column of relevant Uploader. The Date column must be of "TEXT" format. Otherwise the date will be changed to a number that SQL won't recognise as a date.
 
-1d.4 Look up the current PeriodName from the table; do a SELECT * on [Tracking].[dbo].[NeckInj_wPeriod] and see period for latest entry. Or, create a new period if relevant. Paste into top row and pull down for all rows.
+1d.4 [IF NECKINJ] Look up the current PeriodName from the table; do a SELECT * on [Tracking].[dbo].[NeckInj_wPeriod] and see period for latest entry. Or, create a new period if relevant. Paste into top row and pull down for all rows.
 
-2. Copy all other data into NeckInj_Uploader.
+2. Copy all other data into relevant Uploader.
 
 3. Drag down the formula in K2, L2 and M2 down until the end of the data (or delete rows below the data if necessary for those columns to be empty below the data.
 
@@ -38,15 +38,14 @@ Welcome to the trackingtables wiki!
 
 8. Ensure to delete all data from NeckInj_Uploader and Scratch_Formatter before pushing any changes to the NeckInj_Uploader template.
 
-9. Run SINGLEUSE_FillGapsinTimeSeries.sql to fill in any gaps in the time series. Edit the day count therein as needed.
+9. Run SINGLEUSE_FillGapsinTimeSeries.sql, editing to point to the correct table, to fill in any gaps in the time series. Edit the day count therein as needed.
 
-10. Push all changes in case fixes made to NeckInjUploader and to capture last gap filling date range.
+10. Push all changes in case fixes made to relevant Uploader and to capture last gap filling date range.
 
 11. Merge back into master, fixing conflicts as needed.
 
 # Data Creation Guidance
 
 Carriage returns should be avoided in the "Notes" column. Either bespoke code or manual deletion is required to enter into SQL.
-
 
 
