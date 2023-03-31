@@ -1,0 +1,1 @@
+New table for weekly mean data - separate from daily data.
